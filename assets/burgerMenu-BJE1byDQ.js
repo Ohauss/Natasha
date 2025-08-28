@@ -1,0 +1,1 @@
+const t=()=>{const n=document.querySelector(".mobile-nav-btn"),o=document.querySelector(".mobile-nav"),e=document.querySelector(".nav-icon");n.onclick=function(){o.classList.toggle("mobile-nav--open"),e.classList.toggle("nav-icon--active"),document.body.classList.toggle("no-scroll")}};export{t as i};
